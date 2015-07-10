@@ -45,3 +45,5 @@ A Format object parses dictionaries to and from an intermediary plaintext format
 ### Serial
 
 The Serial object performs basic serialization and data format interpretation between dictionaries (whose values can only be primitives--logicals, numerics, and strings--or native data structures--lists and dictionaries) and realized Python objects. To support as many object property types as possible, this can also include interpretation of meta-data (class name and version) and non-primitive/native types (such as specific enumerations, complex numerics).
+
+An instance of the Serial class also manages a unique set of registered patterns mapped to specific Protocol and Format classes. Unique instances of the Serial class can then be used to manage multiple sets of REST-ful pipeline mappings in the same programming session.
