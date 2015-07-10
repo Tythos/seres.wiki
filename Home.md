@@ -30,7 +30,7 @@ databases, RSS feeds, web pages, remote sessions, etc.). Even non-REST-ful data 
 by virtue of the SeRes interface and abstraction, be treated in a REST-ful manner.
 
 The one exception is data stores where authentication is required. The in-URI username/password
-standard outlined in RFC-3896 can be used, but is by nature insecure. A quasi-hidden
+standard outlined in RFC3986 can be used, but is by nature insecure. A quasi-hidden
 authentication service (OpenID-based? cookie-based?) should eventually be supported, even though
 this violates the stateless property of REST data store specifications.
 
