@@ -1,5 +1,7 @@
 # Release Milestones
 
+All releases should maintain compatibility with both Python v2 and Python v3.
+
 ## v1.0.0
 
 The v1.0.0 release will be defined by the following features, tested and documented, with appropriate use-cases and data where appropriate.
